@@ -47,3 +47,11 @@ erlaubt sind, damit unerlaubte Käufe erkannt werden.
 Als Vereinsleiter möchte ich benachrichtigt werden, wenn eine Gruppe
 etwas Unerlaubtes kauft, damit ich schnell reagieren kann.
 - [ ] Der Leiter bekommt eine E-Mail mit Gruppe, Bon und Artikel.
+
+
+## MVP-Abgrenzung
+**MVP:** US-1, US-2, US-3
+**Später:** US-4, US-5, US-6
+
+Begründung: Der Leiter kennt die Budgets selbst. Wichtig ist,
+dass er die Gesamtausgaben pro Gruppe sofort sieht.

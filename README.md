@@ -1,2 +1,21 @@
-# belegblick
+# BelegBlick
 Receipts extraction and analysis with LLMs (FastAPI, PostgreSQL)
+
+## Ziel
+BelegBlick hilft Vereinsleitern, die Kassenbons ihrer Gruppen
+automatisch auszuwerten, damit sie sofort nach dem Einkauf sehen,
+wofür Geld ausgegeben wird, ohne jeden Bon Artikel für Artikel
+lesen zu müssen.
+
+## Nutzer & Problem
+Ein Vereinsleiter betreut 4–5 Gruppen, die jede Woche einkaufen.
+Heute liest er jeden Kassenbon selbst, Artikel für Artikel. Das
+kostet ihn viel Zeit. Oder er bekommt die Statistik nur alle
+1–2 Monate vom Steuerberater. Budgetüberschreitungen und
+unnötige Käufe sieht er deshalb zu spät.
+
+## Erfolgskriterien
+1. Mindestens 97 % der Artikel (Name und Preis) werden korrekt
+   erkannt, gemessen an 20 echten Kassenbons mit bekannter Lösung.
+2. Die Ausgaben werden spätestens 30 Sekunden nach dem Hochladen
+   in der Statistik angezeigt (statt nach 1–2 Monaten).

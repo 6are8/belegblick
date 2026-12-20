@@ -1,6 +1,8 @@
 # BelegBlick
 Receipts extraction and analysis with LLMs (FastAPI, PostgreSQL)
 
+[![CI](https://github.com/6are8/belegblick/actions/workflows/ci.yml/badge.svg)](https://github.com/6are8/belegblick/actions/workflows/ci.yml)
+
 ## Ziel
 BelegBlick hilft Vereinsleitern, die Kassenbons ihrer Gruppen
 automatisch auszuwerten, damit sie sofort nach dem Einkauf sehen,

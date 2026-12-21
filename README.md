@@ -21,3 +21,23 @@ unnötige Käufe sieht er deshalb zu spät.
    erkannt, gemessen an 20 echten Kassenbons mit bekannter Lösung.
 2. Die Ausgaben werden spätestens 30 Sekunden nach dem Hochladen
    in der Statistik angezeigt (statt nach 1–2 Monaten).
+
+
+## Starten
+
+Voraussetzungen: Python 3.13, Docker Desktop
+
+1. Konfiguration anlegen:
+   ```
+   cp .env.example .env
+   ```
+2. Datenbank starten:
+   ```
+   docker compose up -d
+   ```
+3. API starten (im aktiven venv):
+   ```
+   fastapi dev app/main.py
+   ```
+
+Health-Check: http://localhost:8000/health

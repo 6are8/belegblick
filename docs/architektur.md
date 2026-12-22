@@ -6,19 +6,21 @@
 
 ```mermaid
 flowchart LR
-    U[Vereinsleiter<br/>Browser] -->|Bon hochladen| A[FastAPI]
+    M[Gruppenmitglied<br/>Browser] -->|Bon hochladen| A[FastAPI]
+    V[Vereinsleiter<br/>Browser] -->|Bon hochladen + Korrektur| A
     A -->|Bild| L[LLM<br/>Bon auslesen]
     L -->|Artikel + Preise| A
     A <--> D[(PostgreSQL)]
-    A -->|Statistik| U
+    A -->|Hinweis + Statistik| V
 ```
 
 **Datenfluss:**
-1. Leiter lädt Foto vom Kassenbon hoch
+1. Gruppenmitglied oder Leiter lädt ein Foto vom Kassenbon hoch
 2. API schickt das Bild an das LLM
-3. LLM gibt Artikel und Preise zurück
-4. API prüft und speichert alles in PostgreSQL
-5. Leiter sieht Statistik pro Gruppe und Kategorie
+3. LLM gibt Artikel, Preise und Gesamtsumme zurück
+4. API vergleicht die Summe der Artikel mit der Bon-Summe und speichert den Bon
+5. Bei Abweichung erscheint ein Hinweis, der Leiter korrigiert die Artikel
+6. Leiter sieht die Statistik pro Gruppe und Kategorie
 
 ## 2. Aktueller Stand
 

@@ -9,8 +9,9 @@
 ## User Stories
 
 ### US-1 Kassenbon hochladen
-Als Gruppenmitglied möchte ich einen Kassenbon fotografieren und
-hochladen, damit der Leiter nicht alle Bons selbst sammeln muss.
+Als Gruppenmitglied oder Vereinsleiter möchte ich einen Kassenbon
+fotografieren und hochladen, damit alle Bons an einem Ort sind.
+- [ ] Der Leiter wählt beim Hochladen die Gruppe aus.
 - [ ] Upload von JPG, PNG oder PDF (max. 10 MB) ist möglich.
 - [ ] Die KI erkennt Händler, Datum, Artikel (Name, Preis) und Gesamtsumme.
 - [ ] Bei unlesbarem Bild oder falschem Dateityp erscheint eine Fehlermeldung.

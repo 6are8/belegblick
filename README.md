@@ -35,7 +35,11 @@ Voraussetzungen: Python 3.13, Docker Desktop
    ```
    docker compose up -d
    ```
-3. API starten (im aktiven venv):
+3. Tabellen und Standard-Kategorien anlegen:
+   ```
+   alembic upgrade head
+   ```
+4. API starten (im aktiven venv):
    ```
    fastapi dev app/main.py
    ```

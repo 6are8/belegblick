@@ -57,7 +57,7 @@ class Kassenbon(Base):
     summe: Mapped[Decimal | None] = mapped_column(Numeric(10, 2))
     bild_pfad: Mapped[str] = mapped_column(String(255))
     status: Mapped[StatusEnum]
-    gruppe_id: Mapped[int] = mapped_column(ForeignKey("gruppen.id"))
+    gruppe_id: Mapped[int | None] = mapped_column(ForeignKey("gruppen.id"))
     hochgeladen_von: Mapped[int] = mapped_column(ForeignKey("benutzer.id"))
     erstellt_am: Mapped[datetime]
 
@@ -70,4 +70,4 @@ class Artikel(Base):
     kassenbon_id: Mapped[int] = mapped_column(ForeignKey("kassenbons.id"))
     kategorie_id: Mapped[int] = mapped_column(ForeignKey("kategorien.id"))
     preis: Mapped[Decimal] = mapped_column(Numeric(10, 2))
-    menge: Mapped[int]
+    menge: Mapped[Decimal] = mapped_column(Numeric(10, 3))

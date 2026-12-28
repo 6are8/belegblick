@@ -39,7 +39,11 @@ Voraussetzungen: Python 3.13, Docker Desktop
    ```
    alembic upgrade head
    ```
-4. API starten (im aktiven venv):
+4. Testbenutzer anlegen (nur einmal, im aktiven venv):
+   ```
+   python -m scripts.testdaten
+   ```   
+5. API starten (im aktiven venv):
    ```
    fastapi dev app/main.py
    ```

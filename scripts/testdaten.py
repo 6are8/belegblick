@@ -11,11 +11,10 @@ with Session(engine) as session:
     benutzer = Benutzer(
         name="Max Mustermann",
         email="max.mustermann@example.com",
-        passwort_hash="hashed_password",
+        passwort_hash="kein-login",
         rolle=RolleEnum.GRUPPENMITGLIED,
-        gruppe_id=gruppe.id
+        gruppe_id=gruppe.id,
     )
     session.add(benutzer)
-    session.flush()
 
     session.commit()

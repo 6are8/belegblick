@@ -45,8 +45,8 @@ async def upload_kassenbon(file: UploadFile):
 
     UPLOAD_ORDNER.mkdir(exist_ok=True)
     pfad = UPLOAD_ORDNER / f"{uuid4()}{ALLOWED_TYPES[file.content_type]}"
-    inhalt = await file.read()  # نسخ
-    pfad.write_bytes(inhalt)  # لصق
+    inhalt = await file.read()
+    pfad.write_bytes(inhalt)
 
     with Session(engine) as session:
         benutzer = session.scalar(
